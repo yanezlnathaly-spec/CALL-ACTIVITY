@@ -7,3 +7,5 @@
 - Insights from Chen & Yang guided our decision to incorporate interactive dialogue and peer collaboration to support learners' language growth.
 
 - Findings from Schorr et al. shaped our decision to rely on a virtual setting to boost learner involvement and situated, context-rich learning.
+
+https://edu.delightex.com/HQN-NMU 
